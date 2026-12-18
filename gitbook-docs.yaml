@@ -11,8 +11,8 @@ site:
       children:
         - type: space
           key: space-1
-          title: bigbashlive Docs
-          path: documentation
+          title: Landing Page
+          path: landing-page
           default: true
           content:
-            directory: ./documentation
+            directory: ./big-bash-live-score/landing-page

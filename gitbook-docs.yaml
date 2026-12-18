@@ -5,8 +5,8 @@ site:
     - type: section
       key: section-1
       title: bigbashlive Docs
-      path: bigbashlive-docs
-      description: ""
+      path: big-bash-live-score
+      description: Explore the latest Big Bash League updates, BBL scores, live cricket results,and match schedules. Follow Melbourne Stars, Sydney Sixers, Adelaide Strikers, Hobart Hurricanes, and Brisbane Heat news, stats, and upcoming T20 matches.
       default: true
       children:
         - type: space
